@@ -1,13 +1,13 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Pratik Vats
+# Hi, I'm Pratik Vats 👋
 
-### 🚀 Aspiring Software Engineer | Full-Stack Developer | DSA Enthusiast
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=7CFC00&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Web+Development+Learner" />
+### Computer Science Undergraduate | Aspiring Software Engineer
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineering;Backend+Development;Full-Stack+Development;Learning+by+Building" alt="Typing SVG" />
 </p>
-
-
 
 <p>
   <a href="https://www.linkedin.com/in/pratik-vats-a81587329/">
@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/pratik_vats_05/">
-    <img src="https://img.shields.io/badge/LEETCODE-1500%2B-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LEETCODE-1800%2B-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
   </a>
   <a href="mailto:pratikvats584@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=flat-square&logo=gmail&logoColor=white" />
@@ -30,120 +30,196 @@
 
 ## 👨‍💻 About Me
 
-- 🌐 Full-stack developer working with **React, Node.js, Express, Spring Boot, and MongoDB**
-- 🧠 Strong problem-solving foundation with **350+ DSA problems solved** and a **1500+ LeetCode rating**
-- 🔌 Experienced in designing **REST APIs** and modular frontend architectures
-- ⚡ I enjoy building clean, maintainable, production-style applications
-- 🎯 Seeking **Software Engineer / SDE / Full-Stack Developer Intern** opportunities
+I'm a Computer Science undergraduate interested in software engineering, backend systems, and full-stack application development.
+
+I enjoy exploring how software systems work, experimenting with different technologies, and turning ideas into functional applications.
+
+- 🎓 Currently pursuing B.E. in Computer Science Engineering (2024–2028).
+- 🧠 Strong problem-solving foundation with **600+ DSA problems solved** and an **1800+ LeetCode rating**.
+- ⚙️ Interested in backend engineering and software architecture.
+- 💻 Building projects involving web applications, simulations, and backend systems.
+- 🌱 Strengthening my development fundamentals through hands-on learning.
+- 🎯 Open to Software Engineering and SDE internship opportunities.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-### 🎨 Frontend
+Technologies I have worked with or am currently learning.
+
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind" alt="Frontend"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,ts&theme=dark" alt="Programming Languages" />
 </p>
 
-### ⚙️ Backend
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Backend"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" alt="Frontend Development" />
 </p>
 
-### 🗄️ Databases
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" alt="Backend Development" />
 </p>
 
-### 💻 Programming Languages
+### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,python,javascript" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" alt="Databases" />
 </p>
 
-### 🔧 Tools & Technologies
+### Development & Deployment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,maven,docker,vercel&theme=dark" alt="Development Tools" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🗜️ Huffman-Based File Compressor
+### 🎬 CinemaHub Lite
 
-> Full-stack file compression application implementing the Huffman Coding algorithm with custom binary encoding.
+**Entertainment Discovery & Ticket Booking Platform**
 
-**Tech Stack:** `C++` `React` `Node.js` `MongoDB`
+A full-stack entertainment platform combining movie, television, and anime discovery with interactive ticket booking and reservation management.
 
-**✨ Highlights**
+**Key Features**
 
-* 📉 Reduces average file size by **35%** via custom Huffman binary encoding
-* 🔁 REST APIs handling end-to-end compression and decompression workflows
-* 📤 File upload and processing support for files up to **10 MB**
-* 🧩 Modular, reusable React components with real-time compression statistics
-* 🗄️ MongoDB-backed metadata storage tracking history across **50+ files**
+- Movie, television, and anime discovery through external API integrations.
+- Interactive seat selection and reservation workflows.
+- Concurrency-aware seat booking and reservation management.
+- User authentication and role-based administrative access.
+- Transaction handling and idempotency safeguards.
+- Payment workflows, booking history, and rewards.
 
-🔗 [View GitHub](https://github.com/Pratik-vats/DAA_4_2025_26/tree/main/daa_project)
+**Tech Stack:** `React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS`
 
----
-
-### 🎬 CinemaHub Lite *(Live Project)*
-
-> Full-stack movie ticket booking platform with an interactive, end-to-end user experience.
-
-**Tech Stack:** `React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
-
-**✨ Highlights**
-
-* 🔐 Secure user authentication with a role-based admin dashboard
-* 💺 Real-time seat booking engine supporting **200+ concurrent seat holds**
-* 🎁 Rewards feature to drive repeat user engagement
-* 💳 Integrated payment workflow for a complete ticket purchase experience
-* 📱 Fully responsive UI across devices
-
-🔗 [Live Project](https://cinema-hub-black.vercel.app/)
+<a href="https://github.com/Pratik-vats/CinemaHub">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://cinema-hub-black.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=flat-square&logo=vercel&logoColor=white" />
+</a>
 
 ---
 
-### 📚 EduExam Platform
+### 🌍 CivSim
 
-> Full-stack online learning platform with role-based access control for Students, Teachers, and Admins.
+**Civilization Simulation Engine**
 
-**Tech Stack:** `React (Vite)` `Spring Boot` `Java 17` `H2 Database`
+A civilization simulation platform exploring the evolution of societies through interconnected population, economic, and resource management systems.
 
-**✨ Highlights**
+**Key Features**
 
-* 🎓 Course management, exam creation, and enrolment via REST APIs
-* 📊 Automated score tracking and progress monitoring
-* 👥 Secure, role-specific dashboards supporting **100+ concurrent users**
+- Multi-generational civilization simulation.
+- Population growth and settlement development.
+- Resource allocation and economic modelling.
+- Deterministic simulation and state management.
+- Interactive visualization of civilization development.
+- Real-time simulation updates.
 
-🔗 [View GitHub](https://github.com/Pratik-vats/Online-Course-and-Exam-Platform)
+**Tech Stack:** `Java` `Spring Boot` `React` `TypeScript`
+
+<a href="https://github.com/Pratik-vats/CivSim">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://civ-sim.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+
+---
+
+### 💬 SpillTheTea
+
+**Real-Time Anonymous Chat Platform**
+
+A full-stack anonymous communication platform focused on real-time interactions, seamless guest participation, and abuse prevention.
+
+**Key Features**
+
+- Anonymous guest sessions without mandatory registration.
+- Real-time messaging using Socket.IO.
+- Live participant tracking.
+- Persistent message history.
+- IP-based connection throttling.
+- Sliding-window rate limiting for spam prevention.
+
+**Tech Stack:** `React` `Node.js` `Express.js` `Socket.IO` `MongoDB`
+
+<a href="https://github.com/Pratik-vats/SpillTheTea">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://spill-the-tea-green.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=flat-square&logo=vercel&logoColor=white" />
+</a>
 
 ---
 
-## 🧠 Data Structures & Algorithms
+### 📋 IssuePilot
 
-<div align="center">
+**Team Issue Tracking & SLA Management System**
 
-### 🏆 350+ Problems Solved · 1500+ LeetCode Rating
+A Jira-inspired backend application for managing software projects, tracking issues, coordinating teams, and monitoring service-level agreements.
 
-<a href="https://leetcode.com/u/pratik_vats_05/"><img src="https://img.shields.io/badge/LeetCode-1500%2B%20Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Rating"/></a>
-<a href="https://leetcode.com/u/pratik_vats_05/"><img src="https://img.shields.io/badge/350%2B-Problems%20Solved-orange?style=for-the-badge" alt="LeetCode Problems"/></a>
+**Key Features**
 
-<p><code>Arrays</code> <code>Strings</code> <code>STL</code> <code>Binary Search</code> <code>Recursion</code> <code>Trees</code> <code>Graphs</code> <code>Dynamic Programming</code> <code>Greedy</code> <code>Backtracking</code></p>
+- JWT authentication with role and project-level permissions.
+- Project management, team membership, and issue assignment.
+- Controlled issue lifecycle with priority-based SLA monitoring.
+- Issue activity history and project-level analytics.
+- Optimistic locking to handle concurrent issue updates.
+- Swagger API documentation, automated testing, and Docker support.
 
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/pratik_vats_05?theme=dark&font=baloo2&ext=heatmap" alt="LeetCode Stats" />
-</div>
+**Tech Stack:** `Java 21` `Spring Boot` `Spring Security` `Spring Data JPA` `PostgreSQL` `Docker` `JUnit`
 
-</div>
+<a href="https://github.com/Pratik-vats/IssuePilot">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 ---
+
+### 💼 TalentSync
+
+**Recruitment Management System**
+
+A full-stack recruitment platform that streamlines hiring operations across applicants, recruiters, and administrators.
+
+**Key Features**
+
+- Dedicated portals for applicants, recruiters, and administrators.
+- Job posting, discovery, search, and filtering.
+- Candidate profile management and protected resume uploads.
+- Integrated PDF resume preview.
+- Multi-stage application tracking and recruitment workflows.
+- Administrative dashboards with hiring pipeline analytics.
+- JWT authentication and role-based access control.
+
+**Tech Stack:** `React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `JWT` `Multer`
+
+<a href="https://github.com/Pratik-vats/TalentSync-Recruitment-System">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://recruitment-management-system-delta.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-238636?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+
+---
+
+## 🔭 Currently Exploring
+
+- Backend engineering and scalable application architecture.
+- Full-stack application development.
+- Software design patterns and system design fundamentals.
+- Database design and query optimization.
+- Application security and authentication.
+- Automated testing, containerization, and deployment.
+
+---
+
 
 ## 📊 GitHub Stats
 
@@ -158,15 +234,8 @@
 
 <img src="https://streak-stats.demolab.com?user=Pratik-vats&theme=tokyonight&hide_border=true" alt="Contribution Streak"/>
 
-### 📈 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratik-vats&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity"/>
-
-### 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/Pratik-vats/Pratik-vats/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
 </div>
+
 
 ---
 
@@ -174,14 +243,22 @@
 
 <div align="center">
 
-I'm actively looking for **Software Engineer / SDE / Full-Stack Developer Intern** opportunities.
+Open to Software Engineering internships, collaborative projects, and opportunities to learn and build.
 
-<a href="https://www.linkedin.com/in/pratik-vats-a81587329/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/pratik_vats_05/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="mailto:pratikvats584@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<p>
+  <a href="https://www.linkedin.com/in/pratik-vats-a81587329/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Pratik-vats">
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:pratikvats584@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<br/>
+**Always learning. Always building.**
 
-⭐️ **If you find my work interesting, consider starring my repositories!**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" />
 
 </div>
